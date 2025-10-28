@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - BeeMyFriend</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body id="page-profile">
+
+    <div class="app-container">
+        <nav class="bottom-nav">
+            <a href="discover.html" class="nav-item">
+                <span class="material-icons-outlined icon">explore</span> Discover
+            </a>
+            <a href="matches.html" class="nav-item">
+                <span class="material-icons-outlined icon">favorite</span> Matches
+            </a>
+            <a href="messages.html" class="nav-item">
+                <span class="material-icons-outlined icon">chat_bubble</span> Messages
+            </a>
+            <a href="profile.html" class="nav-item active">
+                <span class="material-icons-outlined icon">person</span> Profile
+            </a>
+        </nav>
+
+        <main class="main-content">
+            <div class="content-wrapper profile-page">
+                <h1>My Profile</h1>
+                <div style="background: white; padding: 2rem; border-radius: 10px; border: 1px solid var(--border-gray);">
+                    <div style="text-align: center; margin-bottom: 2rem;">
+                        <img src="https://i.imgur.com/gKHY7x5.png" alt="My Avatar" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 1rem;">
+                        <h2>Edmund Setiady, 20</h2>
+                        <p style="color: var(--secondary-text);">Computer Science</p>
+                    </div>
+                    
+                    <h3>My Interests</h3>
+                    <div class="passions-grid" style="grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));">
+                        <div class="passion-tag selected"><span class="material-icons-outlined" style="font-size: 1rem;">shopping_bag</span>Shopping</div>
+                        <div class="passion-tag selected"><span class="material-icons-outlined" style="font-size: 1rem;">directions_run</span>Run</div>
+                        <div class="passion-tag selected"><span class="material-icons-outlined" style="font-size: 1rem;">hiking</span>Traveling</div>
+                    </div>
+
+                    <a href="index.html" class="btn btn-secondary" style="margin-top: 2rem; border-color: var(--danger-red); color: var(--danger-red);">Logout</a>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    </body>
+</html>

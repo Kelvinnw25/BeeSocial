@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messages - BeeMyFriend</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body id="page-messages">
+
+    <div class="app-container">
+        <nav class="bottom-nav">
+            <a href="discover.html" class="nav-item">
+                <span class="material-icons-outlined icon">explore</span> Discover
+            </a>
+            <a href="matches.html" class="nav-item">
+                <span class="material-icons-outlined icon">favorite</span> Matches
+            </a>
+            <a href="messages.html" class="nav-item active">
+                <span class="material-icons-outlined icon">chat_bubble</span> Messages
+            </a>
+            <a href="profile.html" class="nav-item">
+                <span class="material-icons-outlined icon">person</span> Profile
+            </a>
+        </nav>
+
+        <main class="main-content">
+            <div class="content-wrapper messages-page">
+                <div class="messages-layout">
+                    
+                    <div class="messages-list-panel">
+                        <h1>Messages</h1>
+                        <input type="search" class="search-bar" placeholder="Search">
+                        
+                        <div class="activities-section">
+                            <h2>Activities</h2>
+                            <div class="activities-slider">
+                                <a href="#" class="activity-bubble">
+                                    <img src="https://i.imgur.com/gKHY7x5.png" alt="You">
+                                    <span>You</span>
+                                </a>
+                                <a href="#" class="activity-bubble">
+                                    <img src="https://i.imgur.com/cE0Yq3e.jpeg" alt="Chandra">
+                                    <span>Chandra</span>
+                                </a>
+                                <a href="#" class="activity-bubble">
+                                    <img src="https://picsum.photos/60/60?random=1" alt="Niko">
+                                    <span>Niko</span>
+                                </a>
+                                <a href="#" class="activity-bubble">
+                                    <img src="https://i.imgur.com/6Xw6gYm.jpeg" alt="Ronald">
+                                    <span>Ronald</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="messages-section">
+                            <h2>Messages</h2>
+                            <div class="messages-list">
+                                <a href="#" class="message-preview">
+                                    <img class="message-avatar" src="https://picsum.photos/60/60?random=1" alt="Niko">
+                                    <div class="message-info">
+                                        <h4>Niko</h4>
+                                        <p>Okeee</p>
+                                    </div>
+                                    <div class="message-meta">
+                                        <span>23 min</span>
+                                        <span class="badge">1</span>
+                                    </div>
+                                </a>
+                                <a href="#" class="message-preview">
+                                    <img class="message-avatar" src="https://i.imgur.com/6Xw6gYm.jpeg" alt="Ronald">
+                                    <div class="message-info">
+                                        <h4>Ronald</h4>
+                                        <p>Typing...</p>
+                                    </div>
+                                    <div class="message-meta">
+                                        <span>27 min</span>
+                                        <span class="badge">2</span>
+                                    </div>
+                                </a>
+                                <a href="#" class="message-preview">
+                                    <img class="message-avatar" src="https://picsum.photos/60/60?random=3" alt="Vanza">
+                                    <div class="message-info">
+                                        <h4>Vanza</h4>
+                                        <p>Loginkan</p>
+                                    </div>
+                                    <div class="message-meta">
+                                        <span>33 min</span>
+                                    </div>
+                                </a>
+                                <a href="#" class="message-preview" id="kelvin-chat">
+                                    <img class="message-avatar" src="https://i.imgur.com/example4.jpg" alt="Kelvin">
+                                    <div class="message-info">
+                                        <h4>Kelvin</h4>
+                                        <p>Oke, nanti gw ajak temen gw 1 ya</p>
+                                    </div>
+                                    <div class="message-meta">
+                                        <span>1 hour</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chat-window" id="chat-window">
+                        <div class="chat-header">
+                            <span class="material-icons-outlined icon" id="desktop-back-btn">arrow_back_ios_new</span>
+                            <img class="message-avatar chat-avatar" src="https://i.imgur.com/example4.jpg" alt="Kelvin">
+                            <div class="chat-header-info">
+                                <h4>Kelvin</h4>
+                                <p>Online</p>
+                            </div>
+                            <span class="material-icons-outlined icon">more_horiz</span>
+                        </div>
+                        <div class="chat-body">
+                            <div class="chat-bubble received">Mund, besok mau minsoc ga?</div>
+                            <div class="chat-bubble sent">Boleh boleh, dimana dan jam berapa?</div>
+                            <div class="chat-bubble received">Jam 3 di tempat biasa</div>
+                            <div class="chat-bubble sent">Oke, nanti gw ajak temen gw 1 ya</div>
+                        </div>
+                        <div class="chat-input-bar">
+                            <input type="text" placeholder="Your message">
+                            <span class="material-icons-outlined icon">mic</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div class="chat-modal-overlay" id="chat-modal-overlay">
+        <div class="chat-modal-content" id="chat-modal-content">
+            <div class="chat-header">
+                <span class="material-icons-outlined icon" id="modal-close-btn">expand_more</span>
+                <img class="message-avatar chat-avatar" src="https://i.imgur.com/example4.jpg" alt="Kelvin">
+                <div class="chat-header-info">
+                    <h4>Kelvin</h4>
+                    <p>Online</p>
+                </div>
+                <span class="material-icons-outlined icon">more_horiz</span>
+            </div>
+            <div class="chat-body">
+                <div class="chat-bubble received">Mund, besok mau minsoc ga?</div>
+                <div class="chat-bubble sent">Boleh boleh, dimana dan jam berapa?</div>
+                <div class="chat-bubble received">Jam 3 di tempat biasa</div>
+                <div class="chat-bubble sent">Oke, nanti gw ajak temen gw 1 ya</div>
+            </div>
+            <div class="chat-input-bar">
+                <input type="text" placeholder="Your message">
+                <span class="material-icons-outlined icon">mic</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

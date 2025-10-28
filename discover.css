@@ -1,0 +1,108 @@
+/* discover.css */
+
+.discover-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 0.5rem;
+}
+.discover-header h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+.btn-filter {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--primary-red);
+    font-size: 1.8rem;
+}
+
+.swipe-container {
+    position: relative;
+    height: 65vh;
+    margin-top: 1.5rem;
+}
+
+.swipe-card {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: var(--bg-white);
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+/* Efek JS */
+.swipe-card.swipe-left {
+    transform: translateX(-150%) rotate(-30deg) !important;
+    opacity: 0;
+}
+.swipe-card.swipe-right {
+    transform: translateX(150%) rotate(30deg) !important;
+    opacity: 0;
+}
+
+.swipe-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    flex-grow: 1;
+}
+.swipe-card-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 1.5rem;
+    color: white;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+}
+.swipe-card-info h3 {
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+/* Tombol Aksi */
+.swipe-actions {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 1.5rem;
+}
+.action-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: var(--bg-white);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.2s ease;
+}
+.action-btn:active {
+    transform: scale(0.9);
+}
+.action-btn.btn-nope { color: #f44336; font-size: 2rem; }
+.action-btn.btn-like { color: var(--primary-red); font-size: 2.2rem; width: 75px; height: 75px; }
+.action-btn.btn-star { color: var(--star-purple); font-size: 1.8rem; }
+
+/* Desktop view untuk Discover */
+@media (min-width: 768px) {
+    .swipe-container {
+        max-width: 450px;
+        height: 60vh;
+        margin: 2rem auto 0 auto;
+    }
+    .swipe-actions {
+        max-width: 450px;
+        margin: 1.5rem auto 0 auto;
+    }
+}

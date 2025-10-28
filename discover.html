@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover - BeeMyFriend</title>
+    
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="discover.css">
+    
+</head>
+<body id="page-discover">
+
+    <div class="app-container">
+        <nav class="bottom-nav">
+            <a href="discover.html" class="nav-item active">
+                <span class="material-icons-outlined icon">explore</span> Discover
+            </a>
+            <a href="matches.html" class="nav-item">
+                <span class="material-icons-outlined icon">favorite</span> Matches
+            </a>
+            <a href="messages.html" class="nav-item">
+                <span class="material-icons-outlined icon">chat_bubble</span> Messages
+            </a>
+            <a href="profile.html" class="nav-item">
+                <span class="material-icons-outlined icon">person</span> Profile
+            </a>
+        </nav>
+
+        <main class="main-content">
+            <div class="content-wrapper">
+                <div class="discover-header">
+                    <h1>Discover</h1>
+                    <button class="btn-filter">
+                        <span class="material-icons-outlined">tune</span>
+                    </button>
+                </div>
+                
+                <div class="swipe-container">
+                    <div class="swipe-card">
+                        <img src="httpsG://i.imgur.com/uG9g5rG.jpeg" alt="Foto Profil">
+                        <div class="swipe-card-info">
+                            <h3>Edmund Setiady, 20</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swipe-actions">
+                    <button class="action-btn btn-nope" id="nope-btn">
+                        <span class="material-icons-outlined">close</span>
+                    </button>
+                    <button class="action-btn btn-like" id="like-btn">
+                        <span class="material-icons-outlined">favorite</span>
+                    </button>
+                    <button class="action-btn btn-star" id="star-btn">
+                        <span class="material-icons-outlined">star</span>
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="discover.js"></script>
+</body>
+</html>
